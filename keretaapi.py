@@ -1,7 +1,9 @@
 import heapq
 import random
+import streamlit as st
 
 # Mengatur konfigurasi halaman Streamlit
+st.set_page_config(page_title="Smart Kiosk PT KAI", page_icon="🚂", layout="centered")
 
 class NavigasiKeretaApi:
     """Aplikasi Sistem Manajemen dan Navigasi Kereta Api Modern menggunakan Dijkstra"""
